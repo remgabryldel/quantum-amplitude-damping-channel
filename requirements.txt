@@ -53,6 +53,6 @@ stevedore==5.5.0
 sympy==1.14.0
 typing-inspection==0.4.1
 tzdata==2025.2
-urllib3==2.5.0
+urllib3==2.6.0
 wheel==0.45.1
  .
